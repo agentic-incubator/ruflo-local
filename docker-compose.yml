@@ -15,7 +15,7 @@ services:
   # natively on the host instead, set OLLAMA_API_BASE=http://host.docker.internal:11434
   # in .env, and start with:  docker compose up --scale ollama=0
   ollama:
-    image: ollama/ollama:0.40.7@sha256:2e6cc92ffa43b4b1a2e70e315407e00ac97ec125afc71277d73c7efe01c4f31b
+    image: ollama/ollama:0.40.26@sha256:668c3d617fb5909328accbb74eb435e2fde5573a6b8227636c6d90fa0abf52b5
     container_name: ollama
     ports:
       - "11434:11434"
